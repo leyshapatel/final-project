@@ -5207,3 +5207,319 @@ html[data-theme="dark"] #whiteboard-canvas {
   margin-left: 240px;
   width: calc(100% - 258px);
 }
+
+/* =================================================================
+   PARENTS-DAY ELEVATION — study arcade x field lab, sharpened.
+   Preserves the existing identity (graph paper, hard-offset
+   "scoreboard" shadows, notebook > markers) and elevates it:
+   a real display face, disciplined accents, projector legibility.
+   ================================================================= */
+
+:root {
+  --electric: #2348e6;
+  --signal: #ff3f6c;
+  --solar: #ffd23f;
+  --mint: #00a884;
+  --pop: 6px;
+  --pop-lg: 9px;
+  --display: "Archivo Black", "Space Grotesk", system-ui, sans-serif;
+  --body: "Space Grotesk", Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+html,
+body {
+  font-family: var(--body);
+}
+
+body,
+button,
+input,
+select,
+textarea {
+  font-family: var(--body);
+  letter-spacing: 0.005em;
+}
+
+h1,
+.home-hero h2,
+.hero-copy h2,
+.city-title h2,
+.section-heading h2,
+#sim-title,
+.countdown-card strong,
+.score-ring strong {
+  font-family: var(--display);
+  font-weight: 400;
+  letter-spacing: -0.015em;
+}
+
+h1 {
+  line-height: 0.86;
+  letter-spacing: -0.025em;
+}
+
+h2 {
+  font-family: var(--display);
+  font-weight: 400;
+  letter-spacing: -0.012em;
+}
+
+h3,
+.tab,
+.sidebar-menu button,
+.lab-dock button {
+  font-family: var(--body);
+}
+
+.kicker,
+.eyebrow,
+.flashcard-face span,
+.city-health span,
+.subject-card span {
+  font-family: var(--body);
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  font-feature-settings: "tnum" 1;
+}
+
+.countdown-card strong,
+.score-ring strong,
+.hero-stats strong,
+.game-stats span,
+.metric strong,
+#accel-value,
+#force-value,
+#mass-value {
+  font-feature-settings: "tnum" 1;
+  font-variant-numeric: tabular-nums;
+}
+
+button {
+  box-shadow: var(--pop) var(--pop) 0 var(--solar);
+}
+
+button:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: calc(var(--pop) + 3px) calc(var(--pop) + 3px) 0 var(--solar);
+}
+
+.app-status {
+  box-shadow: var(--pop) var(--pop) 0 var(--ink);
+}
+
+.countdown-card {
+  box-shadow: var(--pop-lg) var(--pop-lg) 0 var(--signal);
+}
+
+.study-city,
+.world-stage,
+.sim-grid canvas,
+#whiteboard-canvas {
+  box-shadow: var(--pop-lg) var(--pop-lg) 0 rgba(17, 24, 39, 0.16);
+}
+
+.hero-copy h2 {
+  letter-spacing: -0.02em;
+  line-height: 0.92;
+  text-shadow: 4px 4px 0 var(--signal);
+}
+
+.hero-copy .kicker {
+  color: var(--solar);
+}
+
+.panel::before {
+  width: 8px;
+  background: var(--electric);
+}
+
+.start-panel::before { background: var(--electric); }
+#question-form::before { background: var(--solar); }
+#results::before,
+.simulation-visual-panel::before { background: var(--signal); }
+.memory-visual-panel::before { background: var(--mint); }
+.notes-visual-panel::before { background: var(--violet); }
+
+.section-heading .kicker {
+  display: inline-block;
+  padding: 4px 10px;
+  border: 2px solid var(--ink);
+  background: var(--solar);
+  color: var(--ink);
+  letter-spacing: 0.12em;
+}
+#question-form .section-heading .kicker { background: var(--electric); color: #fff; }
+
+.section-heading p:not(.kicker),
+.hero-copy p,
+.home-hero p,
+.city-title p:last-child,
+.empty {
+  font-size: 1.06rem;
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+.section-heading p:not(.kicker) {
+  color: #3a445c;
+}
+
+.home-hero,
+.hero-panel {
+  padding-right: clamp(24px, 4vw, 56px);
+}
+
+.home-hero .today-head,
+.home-hero h2 {
+  max-width: min(100%, calc(100% - 150px));
+}
+
+#profile-portal::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 110;
+  width: clamp(150px, 26vw, 470px);
+  height: 92px;
+  pointer-events: none;
+  background: linear-gradient(200deg, rgba(255, 253, 244, 0.96) 40%, rgba(255, 253, 244, 0));
+}
+
+.theme-chip,
+.profile-chip {
+  background: var(--paper);
+}
+.inbox-chip {
+  background: var(--solar);
+}
+
+.sidebar-menu button:hover {
+  background: var(--electric);
+  color: #fff;
+  transform: translateX(2px);
+}
+.sidebar-menu button:hover::before {
+  color: var(--solar);
+}
+
+.command-button {
+  letter-spacing: 0.01em;
+  line-height: 1.15;
+}
+
+.result-card {
+  border-left: 8px solid var(--mint);
+}
+
+.score-ring strong {
+  font-size: 2.1rem;
+}
+
+.hero-stats strong {
+  color: var(--solar);
+}
+
+.topbar::after {
+  color: rgba(17, 24, 39, 0.06);
+  font-family: var(--display);
+}
+
+a:focus-visible,
+button:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--electric);
+  outline-offset: 3px;
+}
+
+html[data-theme="dark"] {
+  --electric: #6ea0ff;
+  --signal: #fb7185;
+  --solar: #facc15;
+  --mint: #34d399;
+}
+html[data-theme="dark"] .hero-copy h2 {
+  text-shadow: 4px 4px 0 rgba(251, 113, 133, 0.9);
+}
+html[data-theme="dark"] #profile-portal::before {
+  background: linear-gradient(200deg, rgba(11, 17, 32, 0.95) 40%, rgba(11, 17, 32, 0));
+}
+html[data-theme="dark"] .section-heading p:not(.kicker) {
+  color: #aab6cc;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  button:hover {
+    transform: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .global-sidebar,
+  .global-sidebar.app-sidebar {
+    position: relative;
+    left: 0;
+    top: 0;
+    width: auto;
+    max-height: none;
+    border-right: 0;
+    border-bottom: 5px solid var(--ink);
+    margin: 0 12px 14px;
+  }
+  .layout {
+    margin-left: 0;
+    width: calc(100% - 24px);
+  }
+  .home-hero h2,
+  .home-hero .today-head {
+    max-width: 100%;
+  }
+}
+
+/* Keep Study City copy out from under the absolutely-placed sun. */
+.city-title {
+  max-width: min(620px, 56%);
+}
+.city-title h2,
+.city-title p:last-child {
+  max-width: 100%;
+}
+
+/* Mobile: drop the collapsed sidebar below the fixed chip row so the
+   theme/inbox/profile chips never sit on top of the command button. */
+@media (max-width: 760px) {
+  .global-sidebar,
+  .global-sidebar.app-sidebar {
+    margin-top: 72px;
+  }
+  #profile-portal::before {
+    width: 100%;
+    height: 76px;
+  }
+}
+
+/* Mobile chip row: line the three chips up at the top-right edge and
+   reserve space so they never overlap the "What should I do now?" CTA. */
+@media (max-width: 760px) {
+  .theme-chip {
+    top: 12px;
+    right: 122px;
+    width: 44px;
+    height: 44px;
+  }
+  .global-sidebar,
+  .global-sidebar.app-sidebar {
+    margin-top: 0;
+    padding-top: 70px;
+  }
+  .command-button {
+    min-height: 60px;
+  }
+}

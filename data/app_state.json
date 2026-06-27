@@ -3314,6 +3314,380 @@
         ]
       },
       "overall_score": 18
+    },
+    {
+      "id": "session-20260627174659318414",
+      "subject": "Mathematics.",
+      "topic": "Tangents and secants of a circle.",
+      "level": "intermediate",
+      "started_at": "2026-06-27T17:46:59.318414+00:00",
+      "completed_at": null,
+      "status": "diagnostic_ready",
+      "questions": [
+        {
+          "id": "q1",
+          "concept": "Secant line",
+          "question": "What is a secant line of a circle, and how many points does it typically intersect the circle in?",
+          "ideal_answer": "A secant is a line that intersects a circle at two points. Typically, it meets the circle at exactly two points (or more in degenerate cases).",
+          "level": "intermediate"
+        },
+        {
+          "id": "q2",
+          "concept": "Tangent definition",
+          "question": "Define a tangent line to a circle. How is it related to the radius at the point of tangency?",
+          "ideal_answer": "A tangent line touches the circle at exactly one point. At the point of tangency, it is perpendicular to the radius drawn to that point.",
+          "level": "intermediate"
+        },
+        {
+          "id": "q3",
+          "concept": "Tangent-secant angle",
+          "question": "For an angle formed by a tangent and a secant from an external point, where is the angle's measure determined, and which arcs are involved?",
+          "ideal_answer": "The angle equals half the difference of the intercepted arcs. Specifically, it uses the arc between the tangent point and the far secant intersection minus the arc between the tangent point and the near secant intersection.",
+          "level": "intermediate"
+        },
+        {
+          "id": "q4",
+          "concept": "Power of a point",
+          "question": "State the tangent-secant (external) power of a point relationship and explain what lengths are multiplied.",
+          "ideal_answer": "For an external point, the square of the tangent length equals the product of the whole secant length and the external portion of the secant. That is, PT^2 = (PA)(PB) with A as the near intersection and B as the far intersection.",
+          "level": "intermediate"
+        },
+        {
+          "id": "q5",
+          "concept": "Common tangent check",
+          "question": "A line touches a circle at exactly one point and has a radius to that point. How can you verify quickly that the line is tangent using a right angle condition?",
+          "ideal_answer": "Check whether the line is perpendicular to the radius drawn to the point of contact. If the radius and the line form a 90\u00b0 angle at the touching point, the line is tangent.",
+          "level": "intermediate"
+        }
+      ],
+      "concept_items": [
+        {
+          "concept": "Secant line",
+          "question": "What is a secant line of a circle, and how many points does it typically intersect the circle in?",
+          "ideal_answer": "A secant is a line that intersects a circle at two points. Typically, it meets the circle at exactly two points (or more in degenerate cases).",
+          "keywords": [
+            "secant",
+            "intersects two points",
+            "line",
+            "circle",
+            "two intersection points",
+            "secant segment"
+          ],
+          "lesson": "A secant line cuts through the circle and hits it at two locations. The part of the secant between those two points is called a secant segment.",
+          "example": "If a line passes through the circle and meets it at A and B, then line AB is a secant."
+        },
+        {
+          "concept": "Tangent definition",
+          "question": "Define a tangent line to a circle. How is it related to the radius at the point of tangency?",
+          "ideal_answer": "A tangent line touches the circle at exactly one point. At the point of tangency, it is perpendicular to the radius drawn to that point.",
+          "keywords": [
+            "tangent",
+            "one point of contact",
+            "perpendicular",
+            "radius",
+            "point of tangency",
+            "90 degrees"
+          ],
+          "lesson": "A tangent just \u201ckisses\u201d the circle without cutting through it, so it intersects at one point only. The radius to the tangency point is always perpendicular to the tangent line.",
+          "example": "If T is the tangency point and OT is the radius, then the tangent at T is perpendicular to OT."
+        },
+        {
+          "concept": "Tangent-secant angle",
+          "question": "For an angle formed by a tangent and a secant from an external point, where is the angle's measure determined, and which arcs are involved?",
+          "ideal_answer": "The angle equals half the difference of the intercepted arcs. Specifically, it uses the arc between the tangent point and the far secant intersection minus the arc between the tangent point and the near secant intersection.",
+          "keywords": [
+            "tangent-secant angle",
+            "half difference",
+            "intercepted arcs",
+            "external point",
+            "near arc",
+            "far arc"
+          ],
+          "lesson": "When a tangent and a secant are drawn from an outside point, they intercept two arcs of the circle. The angle at the external point depends on the difference between those arcs, divided by two.",
+          "example": "If the intercepted far arc measures 140\u00b0 and the near arc measures 60\u00b0, the angle is (140\u00b0\u221260\u00b0)/2 = 40\u00b0."
+        },
+        {
+          "concept": "Power of a point",
+          "question": "State the tangent-secant (external) power of a point relationship and explain what lengths are multiplied.",
+          "ideal_answer": "For an external point, the square of the tangent length equals the product of the whole secant length and the external portion of the secant. That is, PT^2 = (PA)(PB) with A as the near intersection and B as the far intersection.",
+          "keywords": [
+            "power of a point",
+            "tangent squared",
+            "whole secant",
+            "external secant",
+            "product",
+            "intersections"
+          ],
+          "lesson": "The power of a point links the lengths made by tangent and secant segments from the same external point. Using the tangent segment length and the two parts of the secant, the multiplication gives an invariant value.",
+          "example": "If PT = 7, and a secant from P hits the circle at A and B with PA = 5 and PB = 12, then PT^2 = 49 and PA\u00b7PB = 5\u00b712 = 60, so the values must match for consistency."
+        },
+        {
+          "concept": "Common tangent check",
+          "question": "A line touches a circle at exactly one point and has a radius to that point. How can you verify quickly that the line is tangent using a right angle condition?",
+          "ideal_answer": "Check whether the line is perpendicular to the radius drawn to the point of contact. If the radius and the line form a 90\u00b0 angle at the touching point, the line is tangent.",
+          "keywords": [
+            "verify tangent",
+            "perpendicular radius",
+            "right angle",
+            "point of contact",
+            "tangent test",
+            "90 degrees"
+          ],
+          "lesson": "A quick test for tangency is the perpendicularity rule: the tangent must be perpendicular to the radius at the tangency point. If the angle between the radius and the line is 90\u00b0, the line is tangent.",
+          "example": "If radius OM meets the line at point M and \u2220OML = 90\u00b0, then the line through M is tangent to the circle at M."
+        }
+      ],
+      "answers": [],
+      "results": [],
+      "lesson": null,
+      "overall_score": null
+    },
+    {
+      "id": "session-20260627212127154026",
+      "subject": "Physics",
+      "topic": "Newton's Laws",
+      "level": "beginner",
+      "started_at": "2026-06-27T21:21:27.154026+00:00",
+      "completed_at": "2026-06-27T21:21:51.022878+00:00",
+      "status": "lesson_ready",
+      "questions": [
+        {
+          "id": "q1",
+          "concept": "First Law of Motion",
+          "question": "If the net force on an object is zero, what happens to its motion?",
+          "ideal_answer": "It stays at rest or keeps moving with constant velocity in a straight line.",
+          "level": "beginner"
+        },
+        {
+          "id": "q2",
+          "concept": "Second Law (F=ma)",
+          "question": "A 2 kg cart is pushed with 6 N. What is its acceleration?",
+          "ideal_answer": "Acceleration is 3 m/s\u00b2, because a = F/m = 6/2.",
+          "level": "beginner"
+        },
+        {
+          "id": "q3",
+          "concept": "Third Law Pairs",
+          "question": "When you push on a wall with a force of 50 N, what force does the wall exert on you (magnitude and direction)?",
+          "ideal_answer": "The wall exerts a 50 N force on you in the opposite direction.",
+          "level": "beginner"
+        },
+        {
+          "id": "q4",
+          "concept": "Net Force Direction",
+          "question": "Two horizontal forces act on a 10 kg box: 8 N to the right and 3 N to the left. What is the net force and which way does the box accelerate?",
+          "ideal_answer": "Net force is 5 N to the right, so it accelerates to the right.",
+          "level": "beginner"
+        },
+        {
+          "id": "q5",
+          "concept": "Inertia vs Force",
+          "question": "A moving car suddenly stops. Which concept best explains why you feel pushed forward when braking?",
+          "ideal_answer": "Inertia: your body tends to keep moving at the same velocity until a force (seat belt, friction) slows you down.",
+          "level": "beginner"
+        }
+      ],
+      "concept_items": [
+        {
+          "concept": "First Law of Motion",
+          "question": "If the net force on an object is zero, what happens to its motion?",
+          "ideal_answer": "It stays at rest or keeps moving with constant velocity in a straight line.",
+          "keywords": [
+            "net force zero",
+            "inertia",
+            "constant velocity",
+            "rest or motion",
+            "straight line",
+            "first law",
+            "unbalanced forces"
+          ],
+          "lesson": "Newton\u2019s First Law says that an object resists changes to its motion (inertia). If no net force acts on it, the velocity does not change\u2014so it either stays still or moves steadily.",
+          "example": "A hockey puck on smooth ice keeps sliding at the same speed because friction is small (net force \u2248 0)."
+        },
+        {
+          "concept": "Second Law (F=ma)",
+          "question": "A 2 kg cart is pushed with 6 N. What is its acceleration?",
+          "ideal_answer": "Acceleration is 3 m/s\u00b2, because a = F/m = 6/2.",
+          "keywords": [
+            "f=ma",
+            "acceleration",
+            "force",
+            "mass",
+            "units",
+            "proportional",
+            "net force"
+          ],
+          "lesson": "Newton\u2019s Second Law links net force to acceleration. The acceleration increases when force increases and decreases when mass increases, since a = F/m.",
+          "example": "If you push a 2 kg cart harder so the net force becomes 8 N, its acceleration becomes 4 m/s\u00b2."
+        },
+        {
+          "concept": "Third Law Pairs",
+          "question": "When you push on a wall with a force of 50 N, what force does the wall exert on you (magnitude and direction)?",
+          "ideal_answer": "The wall exerts a 50 N force on you in the opposite direction.",
+          "keywords": [
+            "action-reaction",
+            "equal magnitude",
+            "opposite direction",
+            "forces pair",
+            "third law",
+            "interaction",
+            "wall pushes back"
+          ],
+          "lesson": "Newton\u2019s Third Law says forces come in pairs: if object A exerts a force on object B, B exerts an equal and opposite force on A. The forces act on different objects, not the same one.",
+          "example": "When you jump forward, your feet push the ground backward and the ground pushes you forward with the same magnitude."
+        },
+        {
+          "concept": "Net Force Direction",
+          "question": "Two horizontal forces act on a 10 kg box: 8 N to the right and 3 N to the left. What is the net force and which way does the box accelerate?",
+          "ideal_answer": "Net force is 5 N to the right, so it accelerates to the right.",
+          "keywords": [
+            "net force",
+            "direction",
+            "opposing forces",
+            "difference forces",
+            "acceleration",
+            "rightward",
+            "leftward"
+          ],
+          "lesson": "When forces oppose, subtract their magnitudes to find the net force. The object accelerates in the net force direction, according to the second law.",
+          "example": "If a tug pulls a boat with 100 N forward and a rope drag pulls back with 60 N, the boat accelerates forward because the net force is 40 N forward."
+        },
+        {
+          "concept": "Inertia vs Force",
+          "question": "A moving car suddenly stops. Which concept best explains why you feel pushed forward when braking?",
+          "ideal_answer": "Inertia: your body tends to keep moving at the same velocity until a force (seat belt, friction) slows you down.",
+          "keywords": [
+            "inertia",
+            "tendency to continue",
+            "change in motion",
+            "seat belt",
+            "friction",
+            "braking force",
+            "newton's first law"
+          ],
+          "lesson": "Inertia is the tendency of an object to resist changes in its motion. When the car brakes, the car\u2019s velocity changes due to a force, but your body keeps moving until external forces act on you.",
+          "example": "During hard braking, passengers lurch forward until their seat belts and the seat apply a backward force."
+        }
+      ],
+      "answers": [
+        {
+          "question_id": "q1",
+          "concept": "First Law of Motion",
+          "answer": "Force equals mass times acceleration, F=ma, net force causes acceleration.",
+          "score": 20,
+          "feedback": "You correctly stated that net force relates to acceleration using F=ma, but you didn\u2019t address the key condition that when net force is zero, acceleration is zero. Remember: with zero net force, the object stays at rest or moves with constant velocity in a straight line."
+        },
+        {
+          "question_id": "q2",
+          "concept": "Second Law (F=ma)",
+          "answer": "not sure",
+          "score": 0,
+          "feedback": "You didn\u2019t provide an acceleration value or apply the correct relationship. Review the Second Law idea that acceleration is found with a = F/m, so for 6 N on a 2 kg cart, a = 6/2 = 3 m/s\u00b2."
+        },
+        {
+          "question_id": "q3",
+          "concept": "Third Law Pairs",
+          "answer": "Force equals mass times acceleration, F=ma, net force causes acceleration.",
+          "score": 5,
+          "feedback": "You correctly recognize that forces relate to acceleration through F=ma, but you did not use Newton\u2019s Third Law to answer the interaction between you and the wall. Remember the wall exerts a force on you with the same magnitude (50 N) in the opposite direction of your push."
+        },
+        {
+          "question_id": "q4",
+          "concept": "Net Force Direction",
+          "answer": "not sure",
+          "score": 0,
+          "feedback": "You didn\u2019t provide an answer, so you\u2019re missing the core idea of subtracting opposing forces to find the net force. Try computing 8 N \u2212 3 N = 5 N to the right, then stating the box accelerates in that direction."
+        },
+        {
+          "question_id": "q5",
+          "concept": "Inertia vs Force",
+          "answer": "Force equals mass times acceleration, F=ma, net force causes acceleration.",
+          "score": 45,
+          "feedback": "You correctly mention that stopping requires a net force and relate it to acceleration using F=ma. However, the feeling of being pushed forward is mainly explained by inertia\u2014your body tends to keep moving while friction/seat belt apply the force to you more slowly than the car."
+        }
+      ],
+      "results": [
+        {
+          "concept": "First Law of Motion",
+          "score": 20,
+          "mastery_level": "weak",
+          "feedback": "You correctly stated that net force relates to acceleration using F=ma, but you didn\u2019t address the key condition that when net force is zero, acceleration is zero. Remember: with zero net force, the object stays at rest or moves with constant velocity in a straight line.",
+          "detected_misconception": "Believes that net force always causes acceleration without applying the special case that zero net force means zero acceleration.",
+          "matched_keywords": [],
+          "graded_by": "ai"
+        },
+        {
+          "concept": "Second Law (F=ma)",
+          "score": 0,
+          "mastery_level": "weak",
+          "feedback": "You didn\u2019t provide an acceleration value or apply the correct relationship. Review the Second Law idea that acceleration is found with a = F/m, so for 6 N on a 2 kg cart, a = 6/2 = 3 m/s\u00b2.",
+          "detected_misconception": "",
+          "matched_keywords": [],
+          "graded_by": "ai"
+        },
+        {
+          "concept": "Third Law Pairs",
+          "score": 5,
+          "mastery_level": "weak",
+          "feedback": "You correctly recognize that forces relate to acceleration through F=ma, but you did not use Newton\u2019s Third Law to answer the interaction between you and the wall. Remember the wall exerts a force on you with the same magnitude (50 N) in the opposite direction of your push.",
+          "detected_misconception": "Believes the situation should be answered using F=ma/net force rather than Newton\u2019s Third Law pair forces (equal magnitude, opposite direction).",
+          "matched_keywords": [],
+          "graded_by": "ai"
+        },
+        {
+          "concept": "Net Force Direction",
+          "score": 0,
+          "mastery_level": "weak",
+          "feedback": "You didn\u2019t provide an answer, so you\u2019re missing the core idea of subtracting opposing forces to find the net force. Try computing 8 N \u2212 3 N = 5 N to the right, then stating the box accelerates in that direction.",
+          "detected_misconception": "",
+          "matched_keywords": [],
+          "graded_by": "ai"
+        },
+        {
+          "concept": "Inertia vs Force",
+          "score": 45,
+          "mastery_level": "medium",
+          "feedback": "You correctly mention that stopping requires a net force and relate it to acceleration using F=ma. However, the feeling of being pushed forward is mainly explained by inertia\u2014your body tends to keep moving while friction/seat belt apply the force to you more slowly than the car.",
+          "detected_misconception": "Interpreting the experience of being pushed forward primarily as due to force/acceleration rather than inertia (tendency to maintain velocity).",
+          "matched_keywords": [],
+          "graded_by": "ai"
+        }
+      ],
+      "lesson": {
+        "lesson_title": "Targeted Lesson",
+        "sections": [
+          {
+            "concept": "First Law of Motion",
+            "explanation": "Newton\u2019s First Law says that an object resists changes to its motion (inertia). If no net force acts on it, the velocity does not change\u2014so it either stays still or moves steadily.",
+            "example": "A hockey puck on smooth ice keeps sliding at the same speed because friction is small (net force \u2248 0)."
+          },
+          {
+            "concept": "Second Law (F=ma)",
+            "explanation": "Newton\u2019s Second Law links net force to acceleration. The acceleration increases when force increases and decreases when mass increases, since a = F/m.",
+            "example": "If you push a 2 kg cart harder so the net force becomes 8 N, its acceleration becomes 4 m/s\u00b2."
+          },
+          {
+            "concept": "Third Law Pairs",
+            "explanation": "Newton\u2019s Third Law says forces come in pairs: if object A exerts a force on object B, B exerts an equal and opposite force on A. The forces act on different objects, not the same one.",
+            "example": "When you jump forward, your feet push the ground backward and the ground pushes you forward with the same magnitude."
+          },
+          {
+            "concept": "Net Force Direction",
+            "explanation": "When forces oppose, subtract their magnitudes to find the net force. The object accelerates in the net force direction, according to the second law.",
+            "example": "If a tug pulls a boat with 100 N forward and a rope drag pulls back with 60 N, the boat accelerates forward because the net force is 40 N forward."
+          },
+          {
+            "concept": "Inertia vs Force",
+            "explanation": "Inertia is the tendency of an object to resist changes in its motion. When the car brakes, the car\u2019s velocity changes due to a force, but your body keeps moving until external forces act on you.",
+            "example": "During hard braking, passengers lurch forward until their seat belts and the seat apply a backward force."
+          }
+        ],
+        "follow_up_questions": [
+          "Explain the weakest concept again in your own words.",
+          "Create one real-life example using force, motion, or friction."
+        ]
+      },
+      "overall_score": 14
     }
   ],
   "concept_mastery": [
@@ -3425,6 +3799,61 @@
       "last_seen_at": "2026-06-27T16:34:45.942563+00:00",
       "next_revision_at": "2026-06-28T16:34:45.942550+00:00",
       "id": "mastery-10",
+      "times_reviewed": 0
+    },
+    {
+      "subject": "Physics",
+      "topic": "Newton's Laws",
+      "concept": "First Law of Motion",
+      "mastery_level": "weak",
+      "last_score": 20,
+      "last_seen_at": "2026-06-27T21:21:43.719592+00:00",
+      "next_revision_at": "2026-06-28T21:21:43.719585+00:00",
+      "id": "mastery-11",
+      "times_reviewed": 0
+    },
+    {
+      "subject": "Physics",
+      "topic": "Newton's Laws",
+      "concept": "Second Law (F=ma)",
+      "mastery_level": "weak",
+      "last_score": 0,
+      "last_seen_at": "2026-06-27T21:21:45.919411+00:00",
+      "next_revision_at": "2026-06-28T21:21:45.919404+00:00",
+      "id": "mastery-12",
+      "times_reviewed": 0
+    },
+    {
+      "subject": "Physics",
+      "topic": "Newton's Laws",
+      "concept": "Third Law Pairs",
+      "mastery_level": "weak",
+      "last_score": 5,
+      "last_seen_at": "2026-06-27T21:21:47.753575+00:00",
+      "next_revision_at": "2026-06-28T21:21:47.753558+00:00",
+      "id": "mastery-13",
+      "times_reviewed": 0
+    },
+    {
+      "subject": "Physics",
+      "topic": "Newton's Laws",
+      "concept": "Net Force Direction",
+      "mastery_level": "weak",
+      "last_score": 0,
+      "last_seen_at": "2026-06-27T21:21:49.195454+00:00",
+      "next_revision_at": "2026-06-28T21:21:49.195445+00:00",
+      "id": "mastery-14",
+      "times_reviewed": 0
+    },
+    {
+      "subject": "Physics",
+      "topic": "Newton's Laws",
+      "concept": "Inertia vs Force",
+      "mastery_level": "medium",
+      "last_score": 45,
+      "last_seen_at": "2026-06-27T21:21:51.022847+00:00",
+      "next_revision_at": "2026-06-30T21:21:51.022839+00:00",
+      "id": "mastery-15",
       "times_reviewed": 0
     }
   ],

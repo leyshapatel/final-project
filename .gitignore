@@ -3,3 +3,5 @@
 __pycache__/
 *.pyc
 final-project.zip
+node_modules/
+.next/

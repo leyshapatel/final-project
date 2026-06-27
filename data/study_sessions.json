@@ -1,0 +1,18 @@
+[
+  {
+    "id": "session-20260622082251108000",
+    "subject": "Physics",
+    "topic": "Newton's Laws",
+    "level": "beginner",
+    "started_at": "2026-06-22T08:22:51.108000+00:00",
+    "status": "topic_selected"
+  },
+  {
+    "id": "session-20260622082332048057",
+    "subject": "Physics",
+    "topic": "Newton's Laws",
+    "level": "beginner",
+    "started_at": "2026-06-22T08:23:32.048057+00:00",
+    "status": "topic_selected"
+  }
+]
